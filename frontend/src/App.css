@@ -1,0 +1,53 @@
+:root {
+    --bg: #212121;
+    --panel: #171717;
+    --surface: #2f2f2f;
+    --surface-hover: rgba(180, 180, 180, 0.1);
+    --text: #ececec;
+    --muted: #b4b4b4;
+    --border: rgba(255, 255, 255, 0.16);
+    --accent: #339cff;
+}
+
+:root[data-theme="light"] {
+    --bg: #f7f7f8;
+    --panel: #ffffff;
+    --surface: #ececf1;
+    --surface-hover: rgba(17, 24, 39, 0.08);
+    --text: #111827;
+    --muted: #5b6472;
+    --border: rgba(17, 24, 39, 0.14);
+    --accent: #2563eb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Roboto, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    color: var(--text);
+}
+
+input {
+    color: var(--text);
+}
+
+.main {
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+}

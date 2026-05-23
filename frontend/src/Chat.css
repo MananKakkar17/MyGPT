@@ -1,0 +1,36 @@
+.chats {
+    width: 100%;
+    max-width: 760px;
+    flex: 1;
+    overflow-y: auto;
+    padding: 1rem;
+}
+
+.userDiv {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 0.9rem;
+}
+
+.gptDiv {
+    text-align: left;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.userMessage {
+    background-color: var(--surface);
+    padding: 10px 20px;
+    border-radius: 14px;
+    margin-left: auto;
+    max-width: min(500px, 90%);
+    width: fit-content;
+}
+
+.hljs {
+    border-radius: 8px !important;
+}
+
+pre {
+    white-space: pre-wrap;
+}

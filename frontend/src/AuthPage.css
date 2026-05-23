@@ -1,0 +1,57 @@
+.authPage {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: var(--bg);
+    padding: 1rem;
+}
+
+.authPanel {
+    width: min(420px, 100%);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.authPanel h1 {
+    margin: 0 0 0.3rem;
+}
+
+.authPanel p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.authPanel label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    font-size: 0.9rem;
+    color: var(--text);
+}
+
+.authError {
+    color: #f87171 !important;
+    font-size: 0.9rem;
+}
+
+.primaryButton,
+.textButton {
+    justify-content: center;
+    width: 100%;
+}
+
+.primaryButton {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+
+.textButton {
+    border: none;
+    color: var(--muted);
+}

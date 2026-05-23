@@ -1,0 +1,88 @@
+.dashboard {
+    width: 100%;
+    min-height: 100vh;
+    padding: 2rem;
+    background: var(--bg);
+}
+
+.dashboardHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.dashboardHeader h1,
+.recentThreads h2 {
+    margin: 0;
+}
+
+.dashboardHeader p,
+.recentThreads p {
+    color: var(--muted);
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.statsGrid div,
+.recentThreads {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.statsGrid span,
+.recentThread small {
+    color: var(--muted);
+}
+
+.statsGrid strong {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 2rem;
+}
+
+.recentThreads {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.recentThread {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.recentThread:last-child {
+    border-bottom: none;
+}
+
+.dashboardError {
+    color: #f87171;
+}
+
+@media (max-width: 720px) {
+    .dashboard {
+        padding: 1rem;
+    }
+
+    .dashboardHeader,
+    .recentThread {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .statsGrid {
+        grid-template-columns: 1fr;
+    }
+}
